@@ -1,0 +1,13 @@
+material,unit,selected_model,horizon_months,test_targets,mae,rmse,mape_percent,naive_mae,last_observation
+cotton-kapas-virudhunagar,INR/quintal,random_forest,1,12,127.0183,160.5812,2.0937,165.0833,2025-12
+cotton-kapas-virudhunagar,INR/quintal,random_forest,3,10,171.1449,202.5992,2.8195,220.6,2025-12
+cotton-kapas-virudhunagar,INR/quintal,random_forest,6,7,179.8906,202.9483,3.0446,251.5714,2025-12
+cotton-lint-kanpur,INR/quintal,xgboost,1,12,390.9701,514.5118,4.1733,326.9167,2025-12
+cotton-lint-kanpur,INR/quintal,xgboost,3,10,437.9535,533.2468,4.6971,454.5,2025-12
+cotton-lint-kanpur,INR/quintal,xgboost,6,7,491.5084,895.455,5.5327,658.2857,2025-12
+cotton-lint-nandyal,INR/quintal,naive,1,12,974.9167,1389.2978,5.2013,974.9167,2025-12
+cotton-lint-nandyal,INR/quintal,naive,3,10,2683.4,3370.049,15.3995,2683.4,2025-12
+cotton-lint-nandyal,INR/quintal,naive,6,7,5156.5714,5522.7814,32.4755,5156.5714,2025-12
+cotton-lint-s6,INR/candy,naive,1,8,2031.5,2763.794,3.4237,2031.5,2026-05
+cotton-lint-s6,INR/candy,naive,3,5,4494.4,5754.2965,7.3527,4494.4,2026-05
+cotton-lint-s6,INR/candy,naive,6,4,5695.75,7542.4793,9.1677,5695.75,2026-05

@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { parsePriceDataset, validateDataset, MAX_DATASET_BYTES } from '../supabase/functions/_shared/dataset-validation.ts';
+const header='date,material,price\n';
+test('valid ISO date and positive number',()=>assert.deepEqual(validateDataset(header+'2026-12-01,cotton,120.50','price'),{valid:true,errors:[],count:1}));
+test('BOM, CRLF, quoted commas and escaped quotes',()=>assert.equal(parsePriceDataset('\uFEFFdate,material,price,source\r\n2026-12-01,"cotton",123,"Market, ""A"""\r\n').rows[0].price,123));
+for(const [name,row] of Object.entries({zero:'2026-12-01,cotton,0',negative:'2026-12-01,cotton,-1',infinite:'2026-12-01,cotton,Infinity',partial:'2026-12-01,cotton,12foo',empty:'2026-12-01,,12',bad_date:'2026-02-30,cotton,12',missing:'2026-12-01,cotton',quoted:'2026-12-01,"cotton,12'})) test('reject '+name,()=>assert.equal(validateDataset(header+row,'price').valid,false));
+test('reject mixed valid and invalid rows',()=>assert.equal(validateDataset(header+'2026-12-01,cotton,10\n2026-12-02,cotton,bad','price').valid,false));
+test('reject duplicate material/date',()=>assert.equal(validateDataset(header+'2026-12-01,Cotton,10\n2026-12-01,cotton,11','price').valid,false));
+test('reject duplicate headers',()=>assert.equal(validateDataset('date,material,price,price\n2026-12-01,cotton,10,10','price').valid,false));
+test('reject empty content',()=>assert.equal(validateDataset(header,'price').valid,false));
+test('valid news array',()=>assert.equal(validateDataset(JSON.stringify([{id:'1',title:'title',summary:'summary',date:'2026-12-01'}]),'news').valid,true));
+test('reject null news and mixed types',()=>assert.equal(validateDataset('[null,1,{}]','news').valid,false));
+test('reject invalid JSON',()=>assert.equal(validateDataset('not json','news').valid,false));
+test('reject oversized input',()=>assert.equal(validateDataset('a'.repeat(MAX_DATASET_BYTES+1),'price').valid,false));
+test('reject unsupported dataset type',()=>assert.equal(validateDataset(header,'bogus').valid,false));

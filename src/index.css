@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --background: 210 20% 97%; --foreground: 205 39% 16%;
+    --card: 0 0% 100%; --card-foreground: 205 39% 16%;
+    --popover: 0 0% 100%; --popover-foreground: 205 39% 16%;
+    --primary: 186 89% 29%; --primary-foreground: 0 0% 100%;
+    --secondary: 204 38% 25%; --secondary-foreground: 0 0% 100%;
+    --muted: 210 22% 94%; --muted-foreground: 208 17% 39%;
+    --accent: 184 35% 93%; --accent-foreground: 186 85% 25%;
+    --destructive: 0 68% 44%; --destructive-foreground: 0 0% 100%;
+    --border: 211 19% 87%; --input: 211 19% 80%; --ring: 186 89% 29%;
+    --radius: .625rem;
+    --sidebar-background: 205 52% 16%; --sidebar-foreground: 205 20% 85%;
+    --sidebar-primary: 174 48% 65%; --sidebar-primary-foreground: 205 52% 16%;
+    --sidebar-accent: 204 35% 24%; --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 204 32% 25%; --sidebar-ring: 174 48% 65%;
+    --positive: 151 58% 30%; --negative: 0 68% 44%; --warning: 32 83% 28%;
+    --chart-prediction: 34 60% 43%;
+  }
+  .dark {
+    color-scheme: dark;
+    --background: 210 32% 10%; --foreground: 210 24% 93%;
+    --card: 207 28% 15%; --card-foreground: 210 24% 93%;
+    --popover: 207 28% 15%; --popover-foreground: 210 24% 93%;
+    --primary: 174 52% 61%; --primary-foreground: 205 52% 12%;
+    --secondary: 206 30% 26%; --secondary-foreground: 210 24% 93%;
+    --muted: 207 22% 20%; --muted-foreground: 208 18% 72%;
+    --accent: 187 27% 22%; --accent-foreground: 174 52% 72%;
+    --destructive: 0 66% 52%; --destructive-foreground: 0 0% 100%;
+    --border: 207 24% 25%; --input: 207 24% 34%; --ring: 174 52% 61%;
+    --sidebar-background: 208 42% 11%; --sidebar-foreground: 205 24% 82%;
+    --sidebar-accent: 204 35% 22%; --sidebar-border: 204 28% 23%;
+    --positive: 151 52% 64%; --negative: 0 75% 71%; --warning: 39 84% 70%;
+    --chart-prediction: 37 75% 65%;
+  }
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-background text-foreground antialiased; margin: 0; min-width: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 14px; line-height: 1.55; }
+  h1,h2,h3,h4 { letter-spacing: -.025em; }
+  button, input, select, textarea { font: inherit; }
+  :focus-visible { outline-offset: 3px; }
+  img { max-width: 100%; }
+  #root { min-height: 100dvh; }
+}
+@layer components {
+  .panel { @apply min-w-0 rounded-lg border border-border bg-card text-card-foreground shadow-sm; }
+  .page-stack { @apply flex min-w-0 flex-col gap-5 sm:gap-6; }
+  .page-header { @apply flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between; }
+  .page-title { @apply text-2xl sm:text-[28px] font-semibold leading-tight tracking-tight; overflow-wrap: anywhere; }
+  .page-description { @apply mt-1.5 text-sm text-muted-foreground; }
+  .section-title { @apply text-base sm:text-lg font-semibold leading-snug; }
+  .positive { color: hsl(var(--positive)); }
+  .negative { color: hsl(var(--negative)); }
+  .warning { color: hsl(var(--warning)); }
+  .table-scroll { @apply w-full min-w-0 overflow-x-auto; }
+  .table-scroll table { @apply w-full text-sm; }
+  .table-scroll th { @apply bg-muted/60 text-left text-xs font-semibold text-muted-foreground whitespace-nowrap; }
+  .table-scroll tr { @apply border-b border-border; }
+  .table-scroll tbody tr:last-child { border-bottom: 0; }
+  .table-scroll tbody tr:hover { @apply bg-muted/40; }
+  /* Legacy component names kept for compatibility, without glow or glass effects. */
+  .glass-card { @apply panel; }
+  .gradient-text { @apply text-primary; }
+  .shimmer { @apply bg-muted; }
+}
+.app-shell { display: grid; grid-template-columns: minmax(0, 1fr); min-height: 100dvh; align-items: start; }
+.workspace { min-width: 0; }
+.desktop-sidebar { display: none; }
+@media (min-width: 1024px) {
+  .app-shell { grid-template-columns: var(--nav-width, 240px) minmax(0, 1fr); }
+  .desktop-sidebar { display: flex; position: sticky; top: 0; height: 100dvh; min-width: 0; }
+}
+.dashboard-content { width: 100%; max-width: 1600px; margin-inline: auto; min-width: 0; padding: 20px 16px 32px; }
+@media (min-width: 640px) { .dashboard-content { padding: 28px 24px 40px; } }
+@media (min-width: 1440px) { .dashboard-content { padding: 32px 40px 48px; } }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr)); gap: 14px; }
+@media (min-width: 390px) and (max-width: 639px) { .metric-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; } }
+.admin-metric-grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 160px),1fr)); gap: 12px; }
+.market-chart-grid { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
+@media(min-width: 1280px){.market-chart-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }}
+@media(max-width: 639px){ .recharts-wrapper { max-width: 100%; } }
+@media(prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }

@@ -1,0 +1,15 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import {parsePriceDataset,validateDataset} from "../supabase/functions/_shared/dataset-validation.ts";
+const csv=fs.readFileSync(new URL("../data/textile_historical_prices.csv",import.meta.url),"utf8");
+const {rows,errors}=parsePriceDataset(csv);
+test("all 230 transcribed observations parse with metadata",()=>{assert.deepEqual(errors,[]);assert.equal(rows.length,230);assert.equal(validateDataset(csv,"price").valid,true);});
+test("four independent series, unique month and material, no estimates",()=>{assert.equal(new Set(rows.map(r=>r.material)).size,4);assert.equal(new Set(rows.map(r=>r.material+"|"+r.date)).size,230);assert.ok(rows.every(r=>r.frequency==="monthly"&&r.date.endsWith("-01")&&r.price>0&&!r.predicted));});
+test("published anchors and original units preserved",()=>{const find=(m,d)=>rows.find(r=>r.material===m&&r.date===d);assert.equal(find("cotton-kapas-virudhunagar","2021-01-01").price,5700);assert.equal(find("cotton-lint-kanpur","2022-01-01").price,9013);assert.equal(find("cotton-lint-nandyal","2025-12-01").price,15411);assert.equal(find("cotton-lint-s6","2026-05-01").price,65517);assert.equal(find("cotton-lint-s6","2026-05-01").unit,"INR/candy");assert.equal(find("cotton-kapas-virudhunagar","2021-01-01").unit,"INR/quintal");});
+test("every row has official publication attribution",()=>assert.ok(rows.every(r=>r.source&&r.source_reference&&/^https:\/\/(www\.)?(desagri\.gov\.in|cotcorp\.org\.in)\//.test(r.source_url))));
+test("gap months not fabricated",()=>{assert.equal(rows.filter(r=>r.material==="cotton-lint-s6").length,50);assert.equal(rows.some(r=>r.material==="cotton-lint-s6"&&r.date==="2021-08-01"),false);assert.equal(rows.some(r=>r.date>"2026-05-01"),false);});
+test("reject unit mixing",()=>assert.equal(validateDataset("date,material,price,unit\n2026-01-01,cotton,10,INR/kg\n2026-02-01,cotton,20,INR/candy","price").valid,false));
+test("reject market mixing",()=>assert.equal(validateDataset("date,material,price,market\n2026-01-01,cotton,10,A\n2026-02-01,cotton,20,B","price").valid,false));
+test("reject month anchor and frequency mixing",()=>{assert.equal(validateDataset("date,material,price,frequency\n2026-01-02,cotton,10,monthly","price").valid,false);assert.equal(validateDataset("date,material,price,frequency\n2026-01-01,cotton,10,monthly\n2026-02-01,cotton,20,daily","price").valid,false)});
+test("legacy format remains compatible",()=>assert.equal(validateDataset("date,material,price\n2026-01-01,cotton,10","price").valid,true));

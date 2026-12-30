@@ -1,0 +1,3347 @@
+{
+  "version": "2.0.0",
+  "archive_sha256": "1455d699382e31cb69bc67e3172851033bfade00dfb1b292eced5e85ece43b43",
+  "method": "Expanding-window rolling-origin; observed targets only; equal-weight 1/3/6-month validation MAE; untouched chronological holdout; final refit on full history.",
+  "series": [
+    {
+      "material": "cotton-kapas-virudhunagar",
+      "label": "Cotton kapas \u00b7 Virudhunagar",
+      "unit": "INR/quintal",
+      "market": "Virudhunagar Tamil Nadu India",
+      "frequency": "monthly",
+      "observations": 60,
+      "missing_months": 0,
+      "as_of": "2025-12",
+      "history": [
+        {
+          "date": "2021-01-01",
+          "price": 5700.0
+        },
+        {
+          "date": "2021-02-01",
+          "price": 5700.0
+        },
+        {
+          "date": "2021-03-01",
+          "price": 6000.0
+        },
+        {
+          "date": "2021-04-01",
+          "price": 6100.0
+        },
+        {
+          "date": "2021-05-01",
+          "price": 5900.0
+        },
+        {
+          "date": "2021-06-01",
+          "price": 6000.0
+        },
+        {
+          "date": "2021-07-01",
+          "price": 6300.0
+        },
+        {
+          "date": "2021-08-01",
+          "price": 7000.0
+        },
+        {
+          "date": "2021-09-01",
+          "price": 6800.0
+        },
+        {
+          "date": "2021-10-01",
+          "price": 5800.0
+        },
+        {
+          "date": "2021-11-01",
+          "price": 5800.0
+        },
+        {
+          "date": "2021-12-01",
+          "price": 8100.0
+        },
+        {
+          "date": "2022-01-01",
+          "price": 9375.0
+        },
+        {
+          "date": "2022-02-01",
+          "price": 9500.0
+        },
+        {
+          "date": "2022-03-01",
+          "price": 9400.0
+        },
+        {
+          "date": "2022-04-01",
+          "price": 9760.0
+        },
+        {
+          "date": "2022-05-01",
+          "price": 10250.0
+        },
+        {
+          "date": "2022-06-01",
+          "price": 9050.0
+        },
+        {
+          "date": "2022-07-01",
+          "price": 8380.0
+        },
+        {
+          "date": "2022-08-01",
+          "price": 9500.0
+        },
+        {
+          "date": "2022-09-01",
+          "price": 8770.0
+        },
+        {
+          "date": "2022-10-01",
+          "price": 7250.0
+        },
+        {
+          "date": "2022-11-01",
+          "price": 6300.0
+        },
+        {
+          "date": "2022-12-01",
+          "price": 7380.0
+        },
+        {
+          "date": "2023-01-01",
+          "price": 7225.0
+        },
+        {
+          "date": "2023-02-01",
+          "price": 8150.0
+        },
+        {
+          "date": "2023-03-01",
+          "price": 7060.0
+        },
+        {
+          "date": "2023-04-01",
+          "price": 6275.0
+        },
+        {
+          "date": "2023-05-01",
+          "price": 6100.0
+        },
+        {
+          "date": "2023-06-01",
+          "price": 5580.0
+        },
+        {
+          "date": "2023-07-01",
+          "price": 6050.0
+        },
+        {
+          "date": "2023-08-01",
+          "price": 6075.0
+        },
+        {
+          "date": "2023-09-01",
+          "price": 6060.0
+        },
+        {
+          "date": "2023-10-01",
+          "price": 5925.0
+        },
+        {
+          "date": "2023-11-01",
+          "price": 5600.0
+        },
+        {
+          "date": "2023-12-01",
+          "price": 5220.0
+        },
+        {
+          "date": "2024-01-01",
+          "price": 6188.0
+        },
+        {
+          "date": "2024-02-01",
+          "price": 6175.0
+        },
+        {
+          "date": "2024-03-01",
+          "price": 6460.0
+        },
+        {
+          "date": "2024-04-01",
+          "price": 6275.0
+        },
+        {
+          "date": "2024-05-01",
+          "price": 6240.0
+        },
+        {
+          "date": "2024-06-01",
+          "price": 6075.0
+        },
+        {
+          "date": "2024-07-01",
+          "price": 6050.0
+        },
+        {
+          "date": "2024-08-01",
+          "price": 6240.0
+        },
+        {
+          "date": "2024-09-01",
+          "price": 6550.0
+        },
+        {
+          "date": "2024-10-01",
+          "price": 5975.0
+        },
+        {
+          "date": "2024-11-01",
+          "price": 5947.0
+        },
+        {
+          "date": "2024-12-01",
+          "price": 5609.0
+        },
+        {
+          "date": "2025-01-01",
+          "price": 6200.0
+        },
+        {
+          "date": "2025-02-01",
+          "price": 6200.0
+        },
+        {
+          "date": "2025-03-01",
+          "price": 6350.0
+        },
+        {
+          "date": "2025-04-01",
+          "price": 6175.0
+        },
+        {
+          "date": "2025-05-01",
+          "price": 6220.0
+        },
+        {
+          "date": "2025-06-01",
+          "price": 5975.0
+        },
+        {
+          "date": "2025-07-01",
+          "price": 5850.0
+        },
+        {
+          "date": "2025-08-01",
+          "price": 6100.0
+        },
+        {
+          "date": "2025-09-01",
+          "price": 6100.0
+        },
+        {
+          "date": "2025-10-01",
+          "price": 5900.0
+        },
+        {
+          "date": "2025-11-01",
+          "price": 5825.0
+        },
+        {
+          "date": "2025-12-01",
+          "price": 5950.0
+        }
+      ],
+      "split": {
+        "initial_end": "2023-12",
+        "validation_start": "2024-01",
+        "validation_end": "2024-12",
+        "test_start": "2025-01",
+        "test_end": "2025-12"
+      },
+      "selected_model": "random_forest",
+      "validation": {
+        "naive": {
+          "status": "ok",
+          "score": 317.8786,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 259.75,
+              "rmse": 371.8838,
+              "mape": 4.2335
+            },
+            "3": {
+              "n": 10,
+              "mae": 378.6,
+              "rmse": 543.2149,
+              "mape": 6.189
+            },
+            "6": {
+              "n": 7,
+              "mae": 315.2857,
+              "rmse": 406.2721,
+              "mape": 5.2895
+            }
+          }
+        },
+        "seasonal_naive": {
+          "status": "ok",
+          "score": 339.3905,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 474.0,
+              "rmse": 715.4354,
+              "mape": 7.6795
+            },
+            "3": {
+              "n": 10,
+              "mae": 267.6,
+              "rmse": 341.4938,
+              "mape": 4.3412
+            },
+            "6": {
+              "n": 7,
+              "mae": 276.5714,
+              "rmse": 335.2142,
+              "mape": 4.5543
+            }
+          }
+        },
+        "arima": {
+          "status": "ok",
+          "score": 334.9731,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 276.4083,
+              "rmse": 391.3,
+              "mape": 4.5049
+            },
+            "3": {
+              "n": 10,
+              "mae": 393.7355,
+              "rmse": 570.7177,
+              "mape": 6.4362
+            },
+            "6": {
+              "n": 7,
+              "mae": 334.7755,
+              "rmse": 431.3825,
+              "mape": 5.6131
+            }
+          }
+        },
+        "sarima": {
+          "status": "ok",
+          "score": 378.409,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 303.3775,
+              "rmse": 430.9577,
+              "mape": 4.9152
+            },
+            "3": {
+              "n": 10,
+              "mae": 376.0861,
+              "rmse": 566.1496,
+              "mape": 6.0732
+            },
+            "6": {
+              "n": 7,
+              "mae": 455.7633,
+              "rmse": 635.7235,
+              "mape": 7.4992
+            }
+          }
+        },
+        "random_forest": {
+          "status": "ok",
+          "score": 229.7377,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 243.9893,
+              "rmse": 279.8674,
+              "mape": 3.9473
+            },
+            "3": {
+              "n": 10,
+              "mae": 316.9142,
+              "rmse": 417.5378,
+              "mape": 5.1674
+            },
+            "6": {
+              "n": 7,
+              "mae": 128.3097,
+              "rmse": 151.9614,
+              "mape": 2.1193
+            }
+          }
+        },
+        "xgboost": {
+          "status": "ok",
+          "score": 252.1677,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 227.9276,
+              "rmse": 261.2683,
+              "mape": 3.7122
+            },
+            "3": {
+              "n": 10,
+              "mae": 221.2216,
+              "rmse": 282.0021,
+              "mape": 3.6285
+            },
+            "6": {
+              "n": 7,
+              "mae": 307.3539,
+              "rmse": 368.1602,
+              "mape": 5.0839
+            }
+          }
+        }
+      },
+      "test": {
+        "status": "ok",
+        "score": 159.3513,
+        "metrics": {
+          "1": {
+            "n": 12,
+            "mae": 127.0183,
+            "rmse": 160.5812,
+            "mape": 2.0937
+          },
+          "3": {
+            "n": 10,
+            "mae": 171.1449,
+            "rmse": 202.5992,
+            "mape": 2.8195
+          },
+          "6": {
+            "n": 7,
+            "mae": 179.8906,
+            "rmse": 202.9483,
+            "mape": 3.0446
+          }
+        },
+        "backtest": [
+          {
+            "origin": "2024-12",
+            "date": "2025-01",
+            "horizon": 1,
+            "actual": 6200.0,
+            "predicted": 5827.81
+          },
+          {
+            "origin": "2024-12",
+            "date": "2025-03",
+            "horizon": 3,
+            "actual": 6350.0,
+            "predicted": 5953.24
+          },
+          {
+            "origin": "2024-12",
+            "date": "2025-06",
+            "horizon": 6,
+            "actual": 5975.0,
+            "predicted": 5858.28
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-02",
+            "horizon": 1,
+            "actual": 6200.0,
+            "predicted": 6269.37
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-04",
+            "horizon": 3,
+            "actual": 6175.0,
+            "predicted": 6337.96
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-07",
+            "horizon": 6,
+            "actual": 5850.0,
+            "predicted": 6168.73
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-03",
+            "horizon": 1,
+            "actual": 6350.0,
+            "predicted": 6325.38
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-05",
+            "horizon": 3,
+            "actual": 6220.0,
+            "predicted": 6319.57
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-08",
+            "horizon": 6,
+            "actual": 6100.0,
+            "predicted": 6157.79
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-04",
+            "horizon": 1,
+            "actual": 6175.0,
+            "predicted": 6344.89
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-06",
+            "horizon": 3,
+            "actual": 5975.0,
+            "predicted": 6226.5
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-09",
+            "horizon": 6,
+            "actual": 6100.0,
+            "predicted": 6211.0
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-05",
+            "horizon": 1,
+            "actual": 6220.0,
+            "predicted": 6200.64
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-07",
+            "horizon": 3,
+            "actual": 5850.0,
+            "predicted": 6162.52
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-10",
+            "horizon": 6,
+            "actual": 5900.0,
+            "predicted": 6163.43
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-06",
+            "horizon": 1,
+            "actual": 5975.0,
+            "predicted": 6171.23
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-08",
+            "horizon": 3,
+            "actual": 6100.0,
+            "predicted": 6191.5
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-11",
+            "horizon": 6,
+            "actual": 5825.0,
+            "predicted": 6096.24
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-07",
+            "horizon": 1,
+            "actual": 5850.0,
+            "predicted": 5968.04
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-09",
+            "horizon": 3,
+            "actual": 6100.0,
+            "predicted": 5982.67
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-12",
+            "horizon": 6,
+            "actual": 5950.0,
+            "predicted": 5829.68
+          },
+          {
+            "origin": "2025-07",
+            "date": "2025-08",
+            "horizon": 1,
+            "actual": 6100.0,
+            "predicted": 5916.76
+          },
+          {
+            "origin": "2025-07",
+            "date": "2025-10",
+            "horizon": 3,
+            "actual": 5900.0,
+            "predicted": 5931.47
+          },
+          {
+            "origin": "2025-08",
+            "date": "2025-09",
+            "horizon": 1,
+            "actual": 6100.0,
+            "predicted": 6053.74
+          },
+          {
+            "origin": "2025-08",
+            "date": "2025-11",
+            "horizon": 3,
+            "actual": 5825.0,
+            "predicted": 5918.8
+          },
+          {
+            "origin": "2025-09",
+            "date": "2025-10",
+            "horizon": 1,
+            "actual": 5900.0,
+            "predicted": 6033.7
+          },
+          {
+            "origin": "2025-09",
+            "date": "2025-12",
+            "horizon": 3,
+            "actual": 5950.0,
+            "predicted": 5795.95
+          },
+          {
+            "origin": "2025-10",
+            "date": "2025-11",
+            "horizon": 1,
+            "actual": 5825.0,
+            "predicted": 5843.46
+          },
+          {
+            "origin": "2025-11",
+            "date": "2025-12",
+            "horizon": 1,
+            "actual": 5950.0,
+            "predicted": 5777.15
+          }
+        ]
+      },
+      "baseline_test": {
+        "status": "ok",
+        "score": 212.4182,
+        "metrics": {
+          "1": {
+            "n": 12,
+            "mae": 165.0833,
+            "rmse": 224.3195,
+            "mape": 2.7138
+          },
+          "3": {
+            "n": 10,
+            "mae": 220.6,
+            "rmse": 304.4677,
+            "mape": 3.6333
+          },
+          "6": {
+            "n": 7,
+            "mae": 251.5714,
+            "rmse": 283.1534,
+            "mape": 4.2441
+          }
+        },
+        "backtest": [
+          {
+            "origin": "2024-12",
+            "date": "2025-01",
+            "horizon": 1,
+            "actual": 6200.0,
+            "predicted": 5609.0
+          },
+          {
+            "origin": "2024-12",
+            "date": "2025-03",
+            "horizon": 3,
+            "actual": 6350.0,
+            "predicted": 5609.0
+          },
+          {
+            "origin": "2024-12",
+            "date": "2025-06",
+            "horizon": 6,
+            "actual": 5975.0,
+            "predicted": 5609.0
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-02",
+            "horizon": 1,
+            "actual": 6200.0,
+            "predicted": 6200.0
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-04",
+            "horizon": 3,
+            "actual": 6175.0,
+            "predicted": 6200.0
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-07",
+            "horizon": 6,
+            "actual": 5850.0,
+            "predicted": 6200.0
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-03",
+            "horizon": 1,
+            "actual": 6350.0,
+            "predicted": 6200.0
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-05",
+            "horizon": 3,
+            "actual": 6220.0,
+            "predicted": 6200.0
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-08",
+            "horizon": 6,
+            "actual": 6100.0,
+            "predicted": 6200.0
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-04",
+            "horizon": 1,
+            "actual": 6175.0,
+            "predicted": 6350.0
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-06",
+            "horizon": 3,
+            "actual": 5975.0,
+            "predicted": 6350.0
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-09",
+            "horizon": 6,
+            "actual": 6100.0,
+            "predicted": 6350.0
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-05",
+            "horizon": 1,
+            "actual": 6220.0,
+            "predicted": 6175.0
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-07",
+            "horizon": 3,
+            "actual": 5850.0,
+            "predicted": 6175.0
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-10",
+            "horizon": 6,
+            "actual": 5900.0,
+            "predicted": 6175.0
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-06",
+            "horizon": 1,
+            "actual": 5975.0,
+            "predicted": 6220.0
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-08",
+            "horizon": 3,
+            "actual": 6100.0,
+            "predicted": 6220.0
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-11",
+            "horizon": 6,
+            "actual": 5825.0,
+            "predicted": 6220.0
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-07",
+            "horizon": 1,
+            "actual": 5850.0,
+            "predicted": 5975.0
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-09",
+            "horizon": 3,
+            "actual": 6100.0,
+            "predicted": 5975.0
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-12",
+            "horizon": 6,
+            "actual": 5950.0,
+            "predicted": 5975.0
+          },
+          {
+            "origin": "2025-07",
+            "date": "2025-08",
+            "horizon": 1,
+            "actual": 6100.0,
+            "predicted": 5850.0
+          },
+          {
+            "origin": "2025-07",
+            "date": "2025-10",
+            "horizon": 3,
+            "actual": 5900.0,
+            "predicted": 5850.0
+          },
+          {
+            "origin": "2025-08",
+            "date": "2025-09",
+            "horizon": 1,
+            "actual": 6100.0,
+            "predicted": 6100.0
+          },
+          {
+            "origin": "2025-08",
+            "date": "2025-11",
+            "horizon": 3,
+            "actual": 5825.0,
+            "predicted": 6100.0
+          },
+          {
+            "origin": "2025-09",
+            "date": "2025-10",
+            "horizon": 1,
+            "actual": 5900.0,
+            "predicted": 6100.0
+          },
+          {
+            "origin": "2025-09",
+            "date": "2025-12",
+            "horizon": 3,
+            "actual": 5950.0,
+            "predicted": 6100.0
+          },
+          {
+            "origin": "2025-10",
+            "date": "2025-11",
+            "horizon": 1,
+            "actual": 5825.0,
+            "predicted": 5900.0
+          },
+          {
+            "origin": "2025-11",
+            "date": "2025-12",
+            "horizon": 1,
+            "actual": 5950.0,
+            "predicted": 5825.0
+          }
+        ]
+      },
+      "forecast": [
+        {
+          "date": "2026-01",
+          "horizon": 1,
+          "price": 6036.32
+        },
+        {
+          "date": "2026-02",
+          "horizon": 2,
+          "price": 6144.17
+        },
+        {
+          "date": "2026-03",
+          "horizon": 3,
+          "price": 6271.06
+        },
+        {
+          "date": "2026-04",
+          "horizon": 4,
+          "price": 6262.11
+        },
+        {
+          "date": "2026-05",
+          "horizon": 5,
+          "price": 6218.6
+        },
+        {
+          "date": "2026-06",
+          "horizon": 6,
+          "price": 6039.09
+        }
+      ],
+      "interval_note": "No calibrated prediction interval: short and incomplete history limits reliable coverage estimates."
+    },
+    {
+      "material": "cotton-lint-kanpur",
+      "label": "Cotton lint \u00b7 Kanpur",
+      "unit": "INR/quintal",
+      "market": "Kanpur Uttar Pradesh India",
+      "frequency": "monthly",
+      "observations": 60,
+      "missing_months": 0,
+      "as_of": "2025-12",
+      "history": [
+        {
+          "date": "2021-01-01",
+          "price": 7500.0
+        },
+        {
+          "date": "2021-02-01",
+          "price": 8000.0
+        },
+        {
+          "date": "2021-03-01",
+          "price": 8000.0
+        },
+        {
+          "date": "2021-04-01",
+          "price": 8000.0
+        },
+        {
+          "date": "2021-05-01",
+          "price": 7200.0
+        },
+        {
+          "date": "2021-06-01",
+          "price": 7000.0
+        },
+        {
+          "date": "2021-07-01",
+          "price": 7500.0
+        },
+        {
+          "date": "2021-08-01",
+          "price": 7600.0
+        },
+        {
+          "date": "2021-09-01",
+          "price": 7200.0
+        },
+        {
+          "date": "2021-10-01",
+          "price": 7500.0
+        },
+        {
+          "date": "2021-11-01",
+          "price": 8250.0
+        },
+        {
+          "date": "2021-12-01",
+          "price": 8800.0
+        },
+        {
+          "date": "2022-01-01",
+          "price": 9013.0
+        },
+        {
+          "date": "2022-02-01",
+          "price": 9378.0
+        },
+        {
+          "date": "2022-03-01",
+          "price": 9600.0
+        },
+        {
+          "date": "2022-04-01",
+          "price": 9570.0
+        },
+        {
+          "date": "2022-05-01",
+          "price": 9278.0
+        },
+        {
+          "date": "2022-06-01",
+          "price": 8363.0
+        },
+        {
+          "date": "2022-07-01",
+          "price": 7610.0
+        },
+        {
+          "date": "2022-08-01",
+          "price": 7500.0
+        },
+        {
+          "date": "2022-09-01",
+          "price": 7330.0
+        },
+        {
+          "date": "2022-10-01",
+          "price": 9125.0
+        },
+        {
+          "date": "2022-11-01",
+          "price": 9900.0
+        },
+        {
+          "date": "2022-12-01",
+          "price": 12460.0
+        },
+        {
+          "date": "2023-01-01",
+          "price": 12875.0
+        },
+        {
+          "date": "2023-02-01",
+          "price": 10250.0
+        },
+        {
+          "date": "2023-03-01",
+          "price": 8840.0
+        },
+        {
+          "date": "2023-04-01",
+          "price": 8475.0
+        },
+        {
+          "date": "2023-05-01",
+          "price": 8625.0
+        },
+        {
+          "date": "2023-06-01",
+          "price": 7870.0
+        },
+        {
+          "date": "2023-07-01",
+          "price": 7638.0
+        },
+        {
+          "date": "2023-08-01",
+          "price": 9113.0
+        },
+        {
+          "date": "2023-09-01",
+          "price": 9920.0
+        },
+        {
+          "date": "2023-10-01",
+          "price": 10375.0
+        },
+        {
+          "date": "2023-11-01",
+          "price": 14750.0
+        },
+        {
+          "date": "2023-12-01",
+          "price": 15500.0
+        },
+        {
+          "date": "2024-01-01",
+          "price": 11750.0
+        },
+        {
+          "date": "2024-02-01",
+          "price": 9388.0
+        },
+        {
+          "date": "2024-03-01",
+          "price": 8870.0
+        },
+        {
+          "date": "2024-04-01",
+          "price": 9425.0
+        },
+        {
+          "date": "2024-05-01",
+          "price": 9380.0
+        },
+        {
+          "date": "2024-06-01",
+          "price": 8713.0
+        },
+        {
+          "date": "2024-07-01",
+          "price": 8575.0
+        },
+        {
+          "date": "2024-08-01",
+          "price": 8660.0
+        },
+        {
+          "date": "2024-09-01",
+          "price": 9013.0
+        },
+        {
+          "date": "2024-10-01",
+          "price": 9250.0
+        },
+        {
+          "date": "2024-11-01",
+          "price": 9920.0
+        },
+        {
+          "date": "2024-12-01",
+          "price": 9738.0
+        },
+        {
+          "date": "2025-01-01",
+          "price": 9510.0
+        },
+        {
+          "date": "2025-02-01",
+          "price": 9075.0
+        },
+        {
+          "date": "2025-03-01",
+          "price": 9538.0
+        },
+        {
+          "date": "2025-04-01",
+          "price": 9738.0
+        },
+        {
+          "date": "2025-05-01",
+          "price": 9150.0
+        },
+        {
+          "date": "2025-06-01",
+          "price": 8713.0
+        },
+        {
+          "date": "2025-07-01",
+          "price": 8663.0
+        },
+        {
+          "date": "2025-08-01",
+          "price": 9070.0
+        },
+        {
+          "date": "2025-09-01",
+          "price": 9150.0
+        },
+        {
+          "date": "2025-10-01",
+          "price": 9020.0
+        },
+        {
+          "date": "2025-11-01",
+          "price": 9563.0
+        },
+        {
+          "date": "2025-12-01",
+          "price": 9925.0
+        }
+      ],
+      "split": {
+        "initial_end": "2023-12",
+        "validation_start": "2024-01",
+        "validation_end": "2024-12",
+        "test_start": "2025-01",
+        "test_end": "2025-12"
+      },
+      "selected_model": "xgboost",
+      "validation": {
+        "naive": {
+          "status": "ok",
+          "score": 1319.3254,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 796.8333,
+              "rmse": 1333.9752,
+              "mape": 7.8859
+            },
+            "3": {
+              "n": 10,
+              "mae": 1365.0,
+              "rmse": 2308.3975,
+              "mape": 15.0301
+            },
+            "6": {
+              "n": 7,
+              "mae": 1796.1429,
+              "rmse": 2880.1606,
+              "mape": 20.3965
+            }
+          }
+        },
+        "seasonal_naive": {
+          "status": "ok",
+          "score": 1776.6262,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 1548.25,
+              "rmse": 2307.4831,
+              "mape": 16.0951
+            },
+            "3": {
+              "n": 10,
+              "mae": 1659.2,
+              "rmse": 2487.671,
+              "mape": 17.4385
+            },
+            "6": {
+              "n": 7,
+              "mae": 2122.4286,
+              "rmse": 2937.7262,
+              "mape": 22.2741
+            }
+          }
+        },
+        "arima": {
+          "status": "ok",
+          "score": 1314.8644,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 749.2233,
+              "rmse": 1286.7113,
+              "mape": 7.309
+            },
+            "3": {
+              "n": 10,
+              "mae": 1427.7121,
+              "rmse": 2368.9951,
+              "mape": 15.7811
+            },
+            "6": {
+              "n": 7,
+              "mae": 1767.6579,
+              "rmse": 2876.1181,
+              "mape": 19.9187
+            }
+          }
+        },
+        "sarima": {
+          "status": "unavailable",
+          "reason": "Model did not converge"
+        },
+        "random_forest": {
+          "status": "ok",
+          "score": 1045.1165,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 731.762,
+              "rmse": 1001.3154,
+              "mape": 7.6558
+            },
+            "3": {
+              "n": 10,
+              "mae": 1059.6471,
+              "rmse": 1324.9893,
+              "mape": 11.5024
+            },
+            "6": {
+              "n": 7,
+              "mae": 1343.9404,
+              "rmse": 1694.2824,
+              "mape": 14.802
+            }
+          }
+        },
+        "xgboost": {
+          "status": "ok",
+          "score": 930.0983,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 641.6708,
+              "rmse": 932.279,
+              "mape": 6.7586
+            },
+            "3": {
+              "n": 10,
+              "mae": 1046.3051,
+              "rmse": 1247.3857,
+              "mape": 11.3061
+            },
+            "6": {
+              "n": 7,
+              "mae": 1102.3191,
+              "rmse": 1500.2343,
+              "mape": 12.3627
+            }
+          }
+        }
+      },
+      "test": {
+        "status": "ok",
+        "score": 440.144,
+        "metrics": {
+          "1": {
+            "n": 12,
+            "mae": 390.9701,
+            "rmse": 514.5118,
+            "mape": 4.1733
+          },
+          "3": {
+            "n": 10,
+            "mae": 437.9535,
+            "rmse": 533.2468,
+            "mape": 4.6971
+          },
+          "6": {
+            "n": 7,
+            "mae": 491.5084,
+            "rmse": 895.455,
+            "mape": 5.5327
+          }
+        },
+        "backtest": [
+          {
+            "origin": "2024-12",
+            "date": "2025-01",
+            "horizon": 1,
+            "actual": 9510.0,
+            "predicted": 10843.54
+          },
+          {
+            "origin": "2024-12",
+            "date": "2025-03",
+            "horizon": 3,
+            "actual": 9538.0,
+            "predicted": 10657.62
+          },
+          {
+            "origin": "2024-12",
+            "date": "2025-06",
+            "horizon": 6,
+            "actual": 8713.0,
+            "predicted": 10998.93
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-02",
+            "horizon": 1,
+            "actual": 9075.0,
+            "predicted": 9411.96
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-04",
+            "horizon": 3,
+            "actual": 9738.0,
+            "predicted": 9023.88
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-07",
+            "horizon": 6,
+            "actual": 8663.0,
+            "predicted": 9060.98
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-03",
+            "horizon": 1,
+            "actual": 9538.0,
+            "predicted": 9092.55
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-05",
+            "horizon": 3,
+            "actual": 9150.0,
+            "predicted": 9059.98
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-08",
+            "horizon": 6,
+            "actual": 9070.0,
+            "predicted": 9066.74
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-04",
+            "horizon": 1,
+            "actual": 9738.0,
+            "predicted": 9108.71
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-06",
+            "horizon": 3,
+            "actual": 8713.0,
+            "predicted": 9096.54
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-09",
+            "horizon": 6,
+            "actual": 9150.0,
+            "predicted": 9141.68
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-05",
+            "horizon": 1,
+            "actual": 9150.0,
+            "predicted": 9209.09
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-07",
+            "horizon": 3,
+            "actual": 8663.0,
+            "predicted": 9171.78
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-10",
+            "horizon": 6,
+            "actual": 9020.0,
+            "predicted": 9238.01
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-06",
+            "horizon": 1,
+            "actual": 8713.0,
+            "predicted": 9175.88
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-08",
+            "horizon": 3,
+            "actual": 9070.0,
+            "predicted": 9212.86
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-11",
+            "horizon": 6,
+            "actual": 9563.0,
+            "predicted": 9445.27
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-07",
+            "horizon": 1,
+            "actual": 8663.0,
+            "predicted": 8586.38
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-09",
+            "horizon": 3,
+            "actual": 9150.0,
+            "predicted": 8574.78
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-12",
+            "horizon": 6,
+            "actual": 9925.0,
+            "predicted": 9515.67
+          },
+          {
+            "origin": "2025-07",
+            "date": "2025-08",
+            "horizon": 1,
+            "actual": 9070.0,
+            "predicted": 8667.04
+          },
+          {
+            "origin": "2025-07",
+            "date": "2025-10",
+            "horizon": 3,
+            "actual": 9020.0,
+            "predicted": 8812.93
+          },
+          {
+            "origin": "2025-08",
+            "date": "2025-09",
+            "horizon": 1,
+            "actual": 9150.0,
+            "predicted": 9238.25
+          },
+          {
+            "origin": "2025-08",
+            "date": "2025-11",
+            "horizon": 3,
+            "actual": 9563.0,
+            "predicted": 9428.31
+          },
+          {
+            "origin": "2025-09",
+            "date": "2025-10",
+            "horizon": 1,
+            "actual": 9020.0,
+            "predicted": 9299.44
+          },
+          {
+            "origin": "2025-09",
+            "date": "2025-12",
+            "horizon": 3,
+            "actual": 9925.0,
+            "predicted": 9421.37
+          },
+          {
+            "origin": "2025-10",
+            "date": "2025-11",
+            "horizon": 1,
+            "actual": 9563.0,
+            "predicted": 9435.57
+          },
+          {
+            "origin": "2025-11",
+            "date": "2025-12",
+            "horizon": 1,
+            "actual": 9925.0,
+            "predicted": 9475.27
+          }
+        ]
+      },
+      "baseline_test": {
+        "status": "ok",
+        "score": 479.9008,
+        "metrics": {
+          "1": {
+            "n": 12,
+            "mae": 326.9167,
+            "rmse": 370.7687,
+            "mape": 3.5205
+          },
+          "3": {
+            "n": 10,
+            "mae": 454.5,
+            "rmse": 556.9875,
+            "mape": 4.9715
+          },
+          "6": {
+            "n": 7,
+            "mae": 658.2857,
+            "rmse": 762.8555,
+            "mape": 7.1896
+          }
+        },
+        "backtest": [
+          {
+            "origin": "2024-12",
+            "date": "2025-01",
+            "horizon": 1,
+            "actual": 9510.0,
+            "predicted": 9738.0
+          },
+          {
+            "origin": "2024-12",
+            "date": "2025-03",
+            "horizon": 3,
+            "actual": 9538.0,
+            "predicted": 9738.0
+          },
+          {
+            "origin": "2024-12",
+            "date": "2025-06",
+            "horizon": 6,
+            "actual": 8713.0,
+            "predicted": 9738.0
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-02",
+            "horizon": 1,
+            "actual": 9075.0,
+            "predicted": 9510.0
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-04",
+            "horizon": 3,
+            "actual": 9738.0,
+            "predicted": 9510.0
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-07",
+            "horizon": 6,
+            "actual": 8663.0,
+            "predicted": 9510.0
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-03",
+            "horizon": 1,
+            "actual": 9538.0,
+            "predicted": 9075.0
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-05",
+            "horizon": 3,
+            "actual": 9150.0,
+            "predicted": 9075.0
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-08",
+            "horizon": 6,
+            "actual": 9070.0,
+            "predicted": 9075.0
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-04",
+            "horizon": 1,
+            "actual": 9738.0,
+            "predicted": 9538.0
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-06",
+            "horizon": 3,
+            "actual": 8713.0,
+            "predicted": 9538.0
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-09",
+            "horizon": 6,
+            "actual": 9150.0,
+            "predicted": 9538.0
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-05",
+            "horizon": 1,
+            "actual": 9150.0,
+            "predicted": 9738.0
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-07",
+            "horizon": 3,
+            "actual": 8663.0,
+            "predicted": 9738.0
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-10",
+            "horizon": 6,
+            "actual": 9020.0,
+            "predicted": 9738.0
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-06",
+            "horizon": 1,
+            "actual": 8713.0,
+            "predicted": 9150.0
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-08",
+            "horizon": 3,
+            "actual": 9070.0,
+            "predicted": 9150.0
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-11",
+            "horizon": 6,
+            "actual": 9563.0,
+            "predicted": 9150.0
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-07",
+            "horizon": 1,
+            "actual": 8663.0,
+            "predicted": 8713.0
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-09",
+            "horizon": 3,
+            "actual": 9150.0,
+            "predicted": 8713.0
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-12",
+            "horizon": 6,
+            "actual": 9925.0,
+            "predicted": 8713.0
+          },
+          {
+            "origin": "2025-07",
+            "date": "2025-08",
+            "horizon": 1,
+            "actual": 9070.0,
+            "predicted": 8663.0
+          },
+          {
+            "origin": "2025-07",
+            "date": "2025-10",
+            "horizon": 3,
+            "actual": 9020.0,
+            "predicted": 8663.0
+          },
+          {
+            "origin": "2025-08",
+            "date": "2025-09",
+            "horizon": 1,
+            "actual": 9150.0,
+            "predicted": 9070.0
+          },
+          {
+            "origin": "2025-08",
+            "date": "2025-11",
+            "horizon": 3,
+            "actual": 9563.0,
+            "predicted": 9070.0
+          },
+          {
+            "origin": "2025-09",
+            "date": "2025-10",
+            "horizon": 1,
+            "actual": 9020.0,
+            "predicted": 9150.0
+          },
+          {
+            "origin": "2025-09",
+            "date": "2025-12",
+            "horizon": 3,
+            "actual": 9925.0,
+            "predicted": 9150.0
+          },
+          {
+            "origin": "2025-10",
+            "date": "2025-11",
+            "horizon": 1,
+            "actual": 9563.0,
+            "predicted": 9020.0
+          },
+          {
+            "origin": "2025-11",
+            "date": "2025-12",
+            "horizon": 1,
+            "actual": 9925.0,
+            "predicted": 9563.0
+          }
+        ]
+      },
+      "forecast": [
+        {
+          "date": "2026-01",
+          "horizon": 1,
+          "price": 10648.06
+        },
+        {
+          "date": "2026-02",
+          "horizon": 2,
+          "price": 10880.44
+        },
+        {
+          "date": "2026-03",
+          "horizon": 3,
+          "price": 10849.28
+        },
+        {
+          "date": "2026-04",
+          "horizon": 4,
+          "price": 10828.57
+        },
+        {
+          "date": "2026-05",
+          "horizon": 5,
+          "price": 11368.52
+        },
+        {
+          "date": "2026-06",
+          "horizon": 6,
+          "price": 11356.21
+        }
+      ],
+      "interval_note": "No calibrated prediction interval: short and incomplete history limits reliable coverage estimates."
+    },
+    {
+      "material": "cotton-lint-nandyal",
+      "label": "Cotton lint \u00b7 Nandyal",
+      "unit": "INR/quintal",
+      "market": "Nandyal Andhra Pradesh India",
+      "frequency": "monthly",
+      "observations": 60,
+      "missing_months": 0,
+      "as_of": "2025-12",
+      "history": [
+        {
+          "date": "2021-01-01",
+          "price": 12921.0
+        },
+        {
+          "date": "2021-02-01",
+          "price": 13202.0
+        },
+        {
+          "date": "2021-03-01",
+          "price": 13343.0
+        },
+        {
+          "date": "2021-04-01",
+          "price": 13061.0
+        },
+        {
+          "date": "2021-05-01",
+          "price": 13623.0
+        },
+        {
+          "date": "2021-06-01",
+          "price": 14466.0
+        },
+        {
+          "date": "2021-07-01",
+          "price": 16151.0
+        },
+        {
+          "date": "2021-08-01",
+          "price": 15590.0
+        },
+        {
+          "date": "2021-09-01",
+          "price": 15590.0
+        },
+        {
+          "date": "2021-10-01",
+          "price": 18399.0
+        },
+        {
+          "date": "2021-11-01",
+          "price": 18680.0
+        },
+        {
+          "date": "2021-12-01",
+          "price": 18880.0
+        },
+        {
+          "date": "2022-01-01",
+          "price": 21154.0
+        },
+        {
+          "date": "2022-02-01",
+          "price": 22401.0
+        },
+        {
+          "date": "2022-03-01",
+          "price": 23126.0
+        },
+        {
+          "date": "2022-04-01",
+          "price": 26600.0
+        },
+        {
+          "date": "2022-05-01",
+          "price": 28572.0
+        },
+        {
+          "date": "2022-06-01",
+          "price": 27999.0
+        },
+        {
+          "date": "2022-07-01",
+          "price": 26874.0
+        },
+        {
+          "date": "2022-08-01",
+          "price": 26826.0
+        },
+        {
+          "date": "2022-09-01",
+          "price": 26419.0
+        },
+        {
+          "date": "2022-10-01",
+          "price": 23809.0
+        },
+        {
+          "date": "2022-11-01",
+          "price": 22662.0
+        },
+        {
+          "date": "2022-12-01",
+          "price": 23207.0
+        },
+        {
+          "date": "2023-01-01",
+          "price": 20274.0
+        },
+        {
+          "date": "2023-02-01",
+          "price": 17471.0
+        },
+        {
+          "date": "2023-03-01",
+          "price": 16682.0
+        },
+        {
+          "date": "2023-04-01",
+          "price": 15570.0
+        },
+        {
+          "date": "2023-05-01",
+          "price": 16135.0
+        },
+        {
+          "date": "2023-06-01",
+          "price": 16615.0
+        },
+        {
+          "date": "2023-07-01",
+          "price": 16616.0
+        },
+        {
+          "date": "2023-08-01",
+          "price": 17160.0
+        },
+        {
+          "date": "2023-09-01",
+          "price": 19140.0
+        },
+        {
+          "date": "2023-10-01",
+          "price": 19049.0
+        },
+        {
+          "date": "2023-11-01",
+          "price": 19850.0
+        },
+        {
+          "date": "2023-12-01",
+          "price": 20325.0
+        },
+        {
+          "date": "2024-01-01",
+          "price": 19471.0
+        },
+        {
+          "date": "2024-02-01",
+          "price": 20150.0
+        },
+        {
+          "date": "2024-03-01",
+          "price": 20450.0
+        },
+        {
+          "date": "2024-04-01",
+          "price": 20175.0
+        },
+        {
+          "date": "2024-05-01",
+          "price": 20020.0
+        },
+        {
+          "date": "2024-06-01",
+          "price": 20000.0
+        },
+        {
+          "date": "2024-07-01",
+          "price": 20100.0
+        },
+        {
+          "date": "2024-08-01",
+          "price": 20280.0
+        },
+        {
+          "date": "2024-09-01",
+          "price": 20850.0
+        },
+        {
+          "date": "2024-10-01",
+          "price": 21500.0
+        },
+        {
+          "date": "2024-11-01",
+          "price": 21000.0
+        },
+        {
+          "date": "2024-12-01",
+          "price": 21000.0
+        },
+        {
+          "date": "2025-01-01",
+          "price": 20900.0
+        },
+        {
+          "date": "2025-02-01",
+          "price": 22450.0
+        },
+        {
+          "date": "2025-03-01",
+          "price": 23575.0
+        },
+        {
+          "date": "2025-04-01",
+          "price": 22459.0
+        },
+        {
+          "date": "2025-05-01",
+          "price": 20385.0
+        },
+        {
+          "date": "2025-06-01",
+          "price": 16793.0
+        },
+        {
+          "date": "2025-07-01",
+          "price": 16598.0
+        },
+        {
+          "date": "2025-08-01",
+          "price": 16522.0
+        },
+        {
+          "date": "2025-09-01",
+          "price": 15769.0
+        },
+        {
+          "date": "2025-10-01",
+          "price": 15342.0
+        },
+        {
+          "date": "2025-11-01",
+          "price": 15031.0
+        },
+        {
+          "date": "2025-12-01",
+          "price": 15411.0
+        }
+      ],
+      "split": {
+        "initial_end": "2023-12",
+        "validation_start": "2024-01",
+        "validation_end": "2024-12",
+        "test_start": "2025-01",
+        "test_end": "2025-12"
+      },
+      "selected_model": "naive",
+      "validation": {
+        "naive": {
+          "status": "ok",
+          "score": 509.1532,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 356.9167,
+              "rmse": 449.0923,
+              "mape": 1.7486
+            },
+            "3": {
+              "n": 10,
+              "mae": 486.4,
+              "rmse": 634.6074,
+              "mape": 2.3386
+            },
+            "6": {
+              "n": 7,
+              "mae": 684.1429,
+              "rmse": 792.3014,
+              "mape": 3.2722
+            }
+          }
+        },
+        "seasonal_naive": {
+          "status": "ok",
+          "score": 2582.7865,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 2642.9167,
+              "rmse": 2920.6083,
+              "mape": 13.0009
+            },
+            "3": {
+              "n": 10,
+              "mae": 2823.3,
+              "rmse": 3074.6964,
+              "mape": 13.8591
+            },
+            "6": {
+              "n": 7,
+              "mae": 2282.1429,
+              "rmse": 2508.2865,
+              "mape": 11.1336
+            }
+          }
+        },
+        "arima": {
+          "status": "ok",
+          "score": 598.1474,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 388.5173,
+              "rmse": 520.9876,
+              "mape": 1.9087
+            },
+            "3": {
+              "n": 10,
+              "mae": 582.4937,
+              "rmse": 713.2076,
+              "mape": 2.8198
+            },
+            "6": {
+              "n": 7,
+              "mae": 823.4313,
+              "rmse": 930.6323,
+              "mape": 3.9598
+            }
+          }
+        },
+        "sarima": {
+          "status": "ok",
+          "score": 1248.3478,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 549.7542,
+              "rmse": 871.9229,
+              "mape": 2.7312
+            },
+            "3": {
+              "n": 10,
+              "mae": 1228.3509,
+              "rmse": 1670.6496,
+              "mape": 5.9363
+            },
+            "6": {
+              "n": 7,
+              "mae": 1966.9382,
+              "rmse": 2442.1057,
+              "mape": 9.484
+            }
+          }
+        },
+        "random_forest": {
+          "status": "ok",
+          "score": 1547.7245,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 605.0232,
+              "rmse": 709.6223,
+              "mape": 2.9684
+            },
+            "3": {
+              "n": 10,
+              "mae": 1345.0517,
+              "rmse": 1853.3639,
+              "mape": 6.5463
+            },
+            "6": {
+              "n": 7,
+              "mae": 2693.0986,
+              "rmse": 3457.2081,
+              "mape": 13.1847
+            }
+          }
+        },
+        "xgboost": {
+          "status": "ok",
+          "score": 2124.9057,
+          "metrics": {
+            "1": {
+              "n": 12,
+              "mae": 805.6484,
+              "rmse": 988.9629,
+              "mape": 3.9467
+            },
+            "3": {
+              "n": 10,
+              "mae": 2124.5791,
+              "rmse": 2875.247,
+              "mape": 10.3913
+            },
+            "6": {
+              "n": 7,
+              "mae": 3444.4897,
+              "rmse": 4033.7862,
+              "mape": 16.8026
+            }
+          }
+        }
+      },
+      "test": {
+        "status": "ok",
+        "score": 2938.296,
+        "metrics": {
+          "1": {
+            "n": 12,
+            "mae": 974.9167,
+            "rmse": 1389.2978,
+            "mape": 5.2013
+          },
+          "3": {
+            "n": 10,
+            "mae": 2683.4,
+            "rmse": 3370.049,
+            "mape": 15.3995
+          },
+          "6": {
+            "n": 7,
+            "mae": 5156.5714,
+            "rmse": 5522.7814,
+            "mape": 32.4755
+          }
+        },
+        "backtest": [
+          {
+            "origin": "2024-12",
+            "date": "2025-01",
+            "horizon": 1,
+            "actual": 20900.0,
+            "predicted": 21000.0
+          },
+          {
+            "origin": "2024-12",
+            "date": "2025-03",
+            "horizon": 3,
+            "actual": 23575.0,
+            "predicted": 21000.0
+          },
+          {
+            "origin": "2024-12",
+            "date": "2025-06",
+            "horizon": 6,
+            "actual": 16793.0,
+            "predicted": 21000.0
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-02",
+            "horizon": 1,
+            "actual": 22450.0,
+            "predicted": 20900.0
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-04",
+            "horizon": 3,
+            "actual": 22459.0,
+            "predicted": 20900.0
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-07",
+            "horizon": 6,
+            "actual": 16598.0,
+            "predicted": 20900.0
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-03",
+            "horizon": 1,
+            "actual": 23575.0,
+            "predicted": 22450.0
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-05",
+            "horizon": 3,
+            "actual": 20385.0,
+            "predicted": 22450.0
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-08",
+            "horizon": 6,
+            "actual": 16522.0,
+            "predicted": 22450.0
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-04",
+            "horizon": 1,
+            "actual": 22459.0,
+            "predicted": 23575.0
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-06",
+            "horizon": 3,
+            "actual": 16793.0,
+            "predicted": 23575.0
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-09",
+            "horizon": 6,
+            "actual": 15769.0,
+            "predicted": 23575.0
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-05",
+            "horizon": 1,
+            "actual": 20385.0,
+            "predicted": 22459.0
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-07",
+            "horizon": 3,
+            "actual": 16598.0,
+            "predicted": 22459.0
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-10",
+            "horizon": 6,
+            "actual": 15342.0,
+            "predicted": 22459.0
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-06",
+            "horizon": 1,
+            "actual": 16793.0,
+            "predicted": 20385.0
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-08",
+            "horizon": 3,
+            "actual": 16522.0,
+            "predicted": 20385.0
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-11",
+            "horizon": 6,
+            "actual": 15031.0,
+            "predicted": 20385.0
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-07",
+            "horizon": 1,
+            "actual": 16598.0,
+            "predicted": 16793.0
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-09",
+            "horizon": 3,
+            "actual": 15769.0,
+            "predicted": 16793.0
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-12",
+            "horizon": 6,
+            "actual": 15411.0,
+            "predicted": 16793.0
+          },
+          {
+            "origin": "2025-07",
+            "date": "2025-08",
+            "horizon": 1,
+            "actual": 16522.0,
+            "predicted": 16598.0
+          },
+          {
+            "origin": "2025-07",
+            "date": "2025-10",
+            "horizon": 3,
+            "actual": 15342.0,
+            "predicted": 16598.0
+          },
+          {
+            "origin": "2025-08",
+            "date": "2025-09",
+            "horizon": 1,
+            "actual": 15769.0,
+            "predicted": 16522.0
+          },
+          {
+            "origin": "2025-08",
+            "date": "2025-11",
+            "horizon": 3,
+            "actual": 15031.0,
+            "predicted": 16522.0
+          },
+          {
+            "origin": "2025-09",
+            "date": "2025-10",
+            "horizon": 1,
+            "actual": 15342.0,
+            "predicted": 15769.0
+          },
+          {
+            "origin": "2025-09",
+            "date": "2025-12",
+            "horizon": 3,
+            "actual": 15411.0,
+            "predicted": 15769.0
+          },
+          {
+            "origin": "2025-10",
+            "date": "2025-11",
+            "horizon": 1,
+            "actual": 15031.0,
+            "predicted": 15342.0
+          },
+          {
+            "origin": "2025-11",
+            "date": "2025-12",
+            "horizon": 1,
+            "actual": 15411.0,
+            "predicted": 15031.0
+          }
+        ]
+      },
+      "baseline_test": {
+        "status": "ok",
+        "score": 2938.296,
+        "metrics": {
+          "1": {
+            "n": 12,
+            "mae": 974.9167,
+            "rmse": 1389.2978,
+            "mape": 5.2013
+          },
+          "3": {
+            "n": 10,
+            "mae": 2683.4,
+            "rmse": 3370.049,
+            "mape": 15.3995
+          },
+          "6": {
+            "n": 7,
+            "mae": 5156.5714,
+            "rmse": 5522.7814,
+            "mape": 32.4755
+          }
+        },
+        "backtest": [
+          {
+            "origin": "2024-12",
+            "date": "2025-01",
+            "horizon": 1,
+            "actual": 20900.0,
+            "predicted": 21000.0
+          },
+          {
+            "origin": "2024-12",
+            "date": "2025-03",
+            "horizon": 3,
+            "actual": 23575.0,
+            "predicted": 21000.0
+          },
+          {
+            "origin": "2024-12",
+            "date": "2025-06",
+            "horizon": 6,
+            "actual": 16793.0,
+            "predicted": 21000.0
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-02",
+            "horizon": 1,
+            "actual": 22450.0,
+            "predicted": 20900.0
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-04",
+            "horizon": 3,
+            "actual": 22459.0,
+            "predicted": 20900.0
+          },
+          {
+            "origin": "2025-01",
+            "date": "2025-07",
+            "horizon": 6,
+            "actual": 16598.0,
+            "predicted": 20900.0
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-03",
+            "horizon": 1,
+            "actual": 23575.0,
+            "predicted": 22450.0
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-05",
+            "horizon": 3,
+            "actual": 20385.0,
+            "predicted": 22450.0
+          },
+          {
+            "origin": "2025-02",
+            "date": "2025-08",
+            "horizon": 6,
+            "actual": 16522.0,
+            "predicted": 22450.0
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-04",
+            "horizon": 1,
+            "actual": 22459.0,
+            "predicted": 23575.0
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-06",
+            "horizon": 3,
+            "actual": 16793.0,
+            "predicted": 23575.0
+          },
+          {
+            "origin": "2025-03",
+            "date": "2025-09",
+            "horizon": 6,
+            "actual": 15769.0,
+            "predicted": 23575.0
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-05",
+            "horizon": 1,
+            "actual": 20385.0,
+            "predicted": 22459.0
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-07",
+            "horizon": 3,
+            "actual": 16598.0,
+            "predicted": 22459.0
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-10",
+            "horizon": 6,
+            "actual": 15342.0,
+            "predicted": 22459.0
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-06",
+            "horizon": 1,
+            "actual": 16793.0,
+            "predicted": 20385.0
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-08",
+            "horizon": 3,
+            "actual": 16522.0,
+            "predicted": 20385.0
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-11",
+            "horizon": 6,
+            "actual": 15031.0,
+            "predicted": 20385.0
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-07",
+            "horizon": 1,
+            "actual": 16598.0,
+            "predicted": 16793.0
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-09",
+            "horizon": 3,
+            "actual": 15769.0,
+            "predicted": 16793.0
+          },
+          {
+            "origin": "2025-06",
+            "date": "2025-12",
+            "horizon": 6,
+            "actual": 15411.0,
+            "predicted": 16793.0
+          },
+          {
+            "origin": "2025-07",
+            "date": "2025-08",
+            "horizon": 1,
+            "actual": 16522.0,
+            "predicted": 16598.0
+          },
+          {
+            "origin": "2025-07",
+            "date": "2025-10",
+            "horizon": 3,
+            "actual": 15342.0,
+            "predicted": 16598.0
+          },
+          {
+            "origin": "2025-08",
+            "date": "2025-09",
+            "horizon": 1,
+            "actual": 15769.0,
+            "predicted": 16522.0
+          },
+          {
+            "origin": "2025-08",
+            "date": "2025-11",
+            "horizon": 3,
+            "actual": 15031.0,
+            "predicted": 16522.0
+          },
+          {
+            "origin": "2025-09",
+            "date": "2025-10",
+            "horizon": 1,
+            "actual": 15342.0,
+            "predicted": 15769.0
+          },
+          {
+            "origin": "2025-09",
+            "date": "2025-12",
+            "horizon": 3,
+            "actual": 15411.0,
+            "predicted": 15769.0
+          },
+          {
+            "origin": "2025-10",
+            "date": "2025-11",
+            "horizon": 1,
+            "actual": 15031.0,
+            "predicted": 15342.0
+          },
+          {
+            "origin": "2025-11",
+            "date": "2025-12",
+            "horizon": 1,
+            "actual": 15411.0,
+            "predicted": 15031.0
+          }
+        ]
+      },
+      "forecast": [
+        {
+          "date": "2026-01",
+          "horizon": 1,
+          "price": 15411.0
+        },
+        {
+          "date": "2026-02",
+          "horizon": 2,
+          "price": 15411.0
+        },
+        {
+          "date": "2026-03",
+          "horizon": 3,
+          "price": 15411.0
+        },
+        {
+          "date": "2026-04",
+          "horizon": 4,
+          "price": 15411.0
+        },
+        {
+          "date": "2026-05",
+          "horizon": 5,
+          "price": 15411.0
+        },
+        {
+          "date": "2026-06",
+          "horizon": 6,
+          "price": 15411.0
+        }
+      ],
+      "interval_note": "No calibrated prediction interval: short and incomplete history limits reliable coverage estimates."
+    },
+    {
+      "material": "cotton-lint-s6",
+      "label": "Cotton lint \u00b7 S-6",
+      "unit": "INR/candy",
+      "market": "India domestic spot",
+      "frequency": "monthly",
+      "observations": 50,
+      "missing_months": 15,
+      "as_of": "2026-05",
+      "history": [
+        {
+          "date": "2021-01-01",
+          "price": 43220.0
+        },
+        {
+          "date": "2021-02-01",
+          "price": 44388.0
+        },
+        {
+          "date": "2021-03-01",
+          "price": 45436.0
+        },
+        {
+          "date": "2021-04-01",
+          "price": 45522.0
+        },
+        {
+          "date": "2021-05-01",
+          "price": 46744.0
+        },
+        {
+          "date": "2021-06-01",
+          "price": 50540.0
+        },
+        {
+          "date": "2021-07-01",
+          "price": 53243.0
+        },
+        {
+          "date": "2021-10-01",
+          "price": 59879.0
+        },
+        {
+          "date": "2021-11-01",
+          "price": 65861.0
+        },
+        {
+          "date": "2021-12-01",
+          "price": 65969.0
+        },
+        {
+          "date": "2022-01-01",
+          "price": 73792.0
+        },
+        {
+          "date": "2022-02-01",
+          "price": 77687.0
+        },
+        {
+          "date": "2022-03-01",
+          "price": 81292.0
+        },
+        {
+          "date": "2022-04-01",
+          "price": 92948.0
+        },
+        {
+          "date": "2022-05-01",
+          "price": 99569.0
+        },
+        {
+          "date": "2022-06-01",
+          "price": 97500.0
+        },
+        {
+          "date": "2022-10-01",
+          "price": 68364.0
+        },
+        {
+          "date": "2022-11-01",
+          "price": 67169.0
+        },
+        {
+          "date": "2022-12-01",
+          "price": 64230.0
+        },
+        {
+          "date": "2023-01-01",
+          "price": 62179.0
+        },
+        {
+          "date": "2023-02-01",
+          "price": 62313.0
+        },
+        {
+          "date": "2023-03-01",
+          "price": 61292.0
+        },
+        {
+          "date": "2023-04-01",
+          "price": 62357.0
+        },
+        {
+          "date": "2023-05-01",
+          "price": 59356.0
+        },
+        {
+          "date": "2023-06-01",
+          "price": 57400.0
+        },
+        {
+          "date": "2023-10-01",
+          "price": 58557.0
+        },
+        {
+          "date": "2023-11-01",
+          "price": 56550.0
+        },
+        {
+          "date": "2023-12-01",
+          "price": 55116.0
+        },
+        {
+          "date": "2024-01-01",
+          "price": 55311.0
+        },
+        {
+          "date": "2024-02-01",
+          "price": 57329.0
+        },
+        {
+          "date": "2024-03-01",
+          "price": 60950.0
+        },
+        {
+          "date": "2024-04-01",
+          "price": 59273.0
+        },
+        {
+          "date": "2024-05-01",
+          "price": 57057.0
+        },
+        {
+          "date": "2024-06-01",
+          "price": 56186.0
+        },
+        {
+          "date": "2024-10-01",
+          "price": 56546.0
+        },
+        {
+          "date": "2024-11-01",
+          "price": 54714.0
+        },
+        {
+          "date": "2024-12-01",
+          "price": 53696.0
+        },
+        {
+          "date": "2025-01-01",
+          "price": 53804.0
+        },
+        {
+          "date": "2025-02-01",
+          "price": 53330.0
+        },
+        {
+          "date": "2025-03-01",
+          "price": 53404.0
+        },
+        {
+          "date": "2025-04-01",
+          "price": 54126.0
+        },
+        {
+          "date": "2025-05-01",
+          "price": 54258.0
+        },
+        {
+          "date": "2025-10-01",
+          "price": 53481.0
+        },
+        {
+          "date": "2025-11-01",
+          "price": 52252.0
+        },
+        {
+          "date": "2025-12-01",
+          "price": 52908.0
+        },
+        {
+          "date": "2026-01-01",
+          "price": 55113.0
+        },
+        {
+          "date": "2026-02-01",
+          "price": 54300.0
+        },
+        {
+          "date": "2026-03-01",
+          "price": 55248.0
+        },
+        {
+          "date": "2026-04-01",
+          "price": 60348.0
+        },
+        {
+          "date": "2026-05-01",
+          "price": 65517.0
+        }
+      ],
+      "split": {
+        "initial_end": "2024-03",
+        "validation_start": "2024-04",
+        "validation_end": "2025-04",
+        "test_start": "2025-05",
+        "test_end": "2026-05"
+      },
+      "selected_model": "naive",
+      "validation": {
+        "naive": {
+          "status": "ok",
+          "score": 1798.3037,
+          "metrics": {
+            "1": {
+              "n": 9,
+              "mae": 999.1111,
+              "rmse": 1230.956,
+              "mape": 1.7855
+            },
+            "3": {
+              "n": 5,
+              "mae": 1900.8,
+              "rmse": 2542.3872,
+              "mape": 3.4624
+            },
+            "6": {
+              "n": 4,
+              "mae": 2495.0,
+              "rmse": 2499.1337,
+              "mape": 4.5533
+            }
+          }
+        },
+        "seasonal_naive": {
+          "status": "ok",
+          "score": 3200.9963,
+          "metrics": {
+            "1": {
+              "n": 9,
+              "mae": 3116.8889,
+              "rmse": 3702.1664,
+              "mape": 5.7036
+            },
+            "3": {
+              "n": 5,
+              "mae": 3882.6,
+              "rmse": 4542.4789,
+              "mape": 7.2199
+            },
+            "6": {
+              "n": 4,
+              "mae": 2603.5,
+              "rmse": 2996.791,
+              "mape": 4.7665
+            }
+          }
+        },
+        "arima": {
+          "status": "unavailable",
+          "reason": "Model did not converge"
+        },
+        "sarima": {
+          "status": "ok",
+          "score": 1803.2691,
+          "metrics": {
+            "1": {
+              "n": 9,
+              "mae": 1119.5534,
+              "rmse": 1595.2261,
+              "mape": 1.98
+            },
+            "3": {
+              "n": 5,
+              "mae": 2859.3325,
+              "rmse": 4410.4719,
+              "mape": 5.1722
+            },
+            "6": {
+              "n": 4,
+              "mae": 1430.9214,
+              "rmse": 1675.1021,
+              "mape": 2.622
+            }
+          }
+        },
+        "random_forest": {
+          "status": "ok",
+          "score": 2890.6122,
+          "metrics": {
+            "1": {
+              "n": 9,
+              "mae": 1812.7372,
+              "rmse": 2028.4461,
+              "mape": 3.3245
+            },
+            "3": {
+              "n": 5,
+              "mae": 3196.8939,
+              "rmse": 3230.4968,
+              "mape": 5.9166
+            },
+            "6": {
+              "n": 4,
+              "mae": 3662.2056,
+              "rmse": 3956.4551,
+              "mape": 6.7328
+            }
+          }
+        },
+        "xgboost": {
+          "status": "ok",
+          "score": 12409.5119,
+          "metrics": {
+            "1": {
+              "n": 9,
+              "mae": 7725.8498,
+              "rmse": 9802.0471,
+              "mape": 14.0011
+            },
+            "3": {
+              "n": 5,
+              "mae": 12570.8469,
+              "rmse": 14914.6245,
+              "mape": 23.0914
+            },
+            "6": {
+              "n": 4,
+              "mae": 16931.8389,
+              "rmse": 17382.481,
+              "mape": 30.9466
+            }
+          }
+        }
+      },
+      "test": {
+        "status": "ok",
+        "score": 4073.8833,
+        "metrics": {
+          "1": {
+            "n": 8,
+            "mae": 2031.5,
+            "rmse": 2763.794,
+            "mape": 3.4237
+          },
+          "3": {
+            "n": 5,
+            "mae": 4494.4,
+            "rmse": 5754.2965,
+            "mape": 7.3527
+          },
+          "6": {
+            "n": 4,
+            "mae": 5695.75,
+            "rmse": 7542.4793,
+            "mape": 9.1677
+          }
+        },
+        "backtest": [
+          {
+            "origin": "2025-04",
+            "date": "2025-05",
+            "horizon": 1,
+            "actual": 54258.0,
+            "predicted": 54126.0
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-10",
+            "horizon": 6,
+            "actual": 53481.0,
+            "predicted": 54126.0
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-11",
+            "horizon": 6,
+            "actual": 52252.0,
+            "predicted": 54258.0
+          },
+          {
+            "origin": "2025-10",
+            "date": "2025-11",
+            "horizon": 1,
+            "actual": 52252.0,
+            "predicted": 53481.0
+          },
+          {
+            "origin": "2025-10",
+            "date": "2026-01",
+            "horizon": 3,
+            "actual": 55113.0,
+            "predicted": 53481.0
+          },
+          {
+            "origin": "2025-10",
+            "date": "2026-04",
+            "horizon": 6,
+            "actual": 60348.0,
+            "predicted": 53481.0
+          },
+          {
+            "origin": "2025-11",
+            "date": "2025-12",
+            "horizon": 1,
+            "actual": 52908.0,
+            "predicted": 52252.0
+          },
+          {
+            "origin": "2025-11",
+            "date": "2026-02",
+            "horizon": 3,
+            "actual": 54300.0,
+            "predicted": 52252.0
+          },
+          {
+            "origin": "2025-11",
+            "date": "2026-05",
+            "horizon": 6,
+            "actual": 65517.0,
+            "predicted": 52252.0
+          },
+          {
+            "origin": "2025-12",
+            "date": "2026-01",
+            "horizon": 1,
+            "actual": 55113.0,
+            "predicted": 52908.0
+          },
+          {
+            "origin": "2025-12",
+            "date": "2026-03",
+            "horizon": 3,
+            "actual": 55248.0,
+            "predicted": 52908.0
+          },
+          {
+            "origin": "2026-01",
+            "date": "2026-02",
+            "horizon": 1,
+            "actual": 54300.0,
+            "predicted": 55113.0
+          },
+          {
+            "origin": "2026-01",
+            "date": "2026-04",
+            "horizon": 3,
+            "actual": 60348.0,
+            "predicted": 55113.0
+          },
+          {
+            "origin": "2026-02",
+            "date": "2026-03",
+            "horizon": 1,
+            "actual": 55248.0,
+            "predicted": 54300.0
+          },
+          {
+            "origin": "2026-02",
+            "date": "2026-05",
+            "horizon": 3,
+            "actual": 65517.0,
+            "predicted": 54300.0
+          },
+          {
+            "origin": "2026-03",
+            "date": "2026-04",
+            "horizon": 1,
+            "actual": 60348.0,
+            "predicted": 55248.0
+          },
+          {
+            "origin": "2026-04",
+            "date": "2026-05",
+            "horizon": 1,
+            "actual": 65517.0,
+            "predicted": 60348.0
+          }
+        ]
+      },
+      "baseline_test": {
+        "status": "ok",
+        "score": 4073.8833,
+        "metrics": {
+          "1": {
+            "n": 8,
+            "mae": 2031.5,
+            "rmse": 2763.794,
+            "mape": 3.4237
+          },
+          "3": {
+            "n": 5,
+            "mae": 4494.4,
+            "rmse": 5754.2965,
+            "mape": 7.3527
+          },
+          "6": {
+            "n": 4,
+            "mae": 5695.75,
+            "rmse": 7542.4793,
+            "mape": 9.1677
+          }
+        },
+        "backtest": [
+          {
+            "origin": "2025-04",
+            "date": "2025-05",
+            "horizon": 1,
+            "actual": 54258.0,
+            "predicted": 54126.0
+          },
+          {
+            "origin": "2025-04",
+            "date": "2025-10",
+            "horizon": 6,
+            "actual": 53481.0,
+            "predicted": 54126.0
+          },
+          {
+            "origin": "2025-05",
+            "date": "2025-11",
+            "horizon": 6,
+            "actual": 52252.0,
+            "predicted": 54258.0
+          },
+          {
+            "origin": "2025-10",
+            "date": "2025-11",
+            "horizon": 1,
+            "actual": 52252.0,
+            "predicted": 53481.0
+          },
+          {
+            "origin": "2025-10",
+            "date": "2026-01",
+            "horizon": 3,
+            "actual": 55113.0,
+            "predicted": 53481.0
+          },
+          {
+            "origin": "2025-10",
+            "date": "2026-04",
+            "horizon": 6,
+            "actual": 60348.0,
+            "predicted": 53481.0
+          },
+          {
+            "origin": "2025-11",
+            "date": "2025-12",
+            "horizon": 1,
+            "actual": 52908.0,
+            "predicted": 52252.0
+          },
+          {
+            "origin": "2025-11",
+            "date": "2026-02",
+            "horizon": 3,
+            "actual": 54300.0,
+            "predicted": 52252.0
+          },
+          {
+            "origin": "2025-11",
+            "date": "2026-05",
+            "horizon": 6,
+            "actual": 65517.0,
+            "predicted": 52252.0
+          },
+          {
+            "origin": "2025-12",
+            "date": "2026-01",
+            "horizon": 1,
+            "actual": 55113.0,
+            "predicted": 52908.0
+          },
+          {
+            "origin": "2025-12",
+            "date": "2026-03",
+            "horizon": 3,
+            "actual": 55248.0,
+            "predicted": 52908.0
+          },
+          {
+            "origin": "2026-01",
+            "date": "2026-02",
+            "horizon": 1,
+            "actual": 54300.0,
+            "predicted": 55113.0
+          },
+          {
+            "origin": "2026-01",
+            "date": "2026-04",
+            "horizon": 3,
+            "actual": 60348.0,
+            "predicted": 55113.0
+          },
+          {
+            "origin": "2026-02",
+            "date": "2026-03",
+            "horizon": 1,
+            "actual": 55248.0,
+            "predicted": 54300.0
+          },
+          {
+            "origin": "2026-02",
+            "date": "2026-05",
+            "horizon": 3,
+            "actual": 65517.0,
+            "predicted": 54300.0
+          },
+          {
+            "origin": "2026-03",
+            "date": "2026-04",
+            "horizon": 1,
+            "actual": 60348.0,
+            "predicted": 55248.0
+          },
+          {
+            "origin": "2026-04",
+            "date": "2026-05",
+            "horizon": 1,
+            "actual": 65517.0,
+            "predicted": 60348.0
+          }
+        ]
+      },
+      "forecast": [
+        {
+          "date": "2026-06",
+          "horizon": 1,
+          "price": 65517.0
+        },
+        {
+          "date": "2026-07",
+          "horizon": 2,
+          "price": 65517.0
+        },
+        {
+          "date": "2026-08",
+          "horizon": 3,
+          "price": 65517.0
+        },
+        {
+          "date": "2026-09",
+          "horizon": 4,
+          "price": 65517.0
+        },
+        {
+          "date": "2026-10",
+          "horizon": 5,
+          "price": 65517.0
+        },
+        {
+          "date": "2026-11",
+          "horizon": 6,
+          "price": 65517.0
+        }
+      ],
+      "interval_note": "No calibrated prediction interval: short and incomplete history limits reliable coverage estimates."
+    }
+  ]
+}
